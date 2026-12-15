@@ -20,3 +20,4 @@ Ce dépôt (public) contient les leçons de Lnclass et la méthode pour les écr
 | `referentiel/` | Référentiel d'import : `drenas-2026.json` (41 DRENA) et `etablissements-2026.json` (3 851 écoles), formats `lnclass.drenas` et `lnclass.schools` v1 | Non (importés depuis l'écran Imports ; les tests de l'application les lisent via `CONTENUS_DIR`) |
 | `progressions/` | Progressions DPFC 2026-2027 | Non (deux copies figées servent de fixtures de test dans l'application) |
 | `prompts/` | Prompts de rédaction | Non |
+| `decisions-pedagogiques/` | Choix pédagogiques tranchés (validateur, ADR-0135) et journaux de rédaction des lots de leçons, venus des chantiers de l'application | Non |
